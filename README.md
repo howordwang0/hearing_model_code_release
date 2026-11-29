@@ -1,6 +1,6 @@
 # Hearing-loss model analysis code
 
-This repository contains the analysis code and aggregate outputs accompanying the exploratory manuscript “Incremental Value of Routine Examination Variables Beyond Self-reported Hearing for Audiometric Hearing Loss.” No individual-level KNHANES or NHANES records are included. Obtain source files from the official Korea Disease Control and Prevention Agency (KDCA) and US Centers for Disease Control and Prevention (CDC) portals under their terms of use. Do not commit or redistribute survey microdata.
+This repository contains the analysis code and aggregate outputs accompanying the manuscript “Self-Reported Hearing and Routine Examination Variables for Audiometric Hearing Loss: Incremental Discrimination and Referral Comparisons in Korean and US Surveys.” No individual-level KNHANES or NHANES records are included. Obtain source files from the official Korea Disease Control and Prevention Agency (KDCA) and US Centers for Disease Control and Prevention (CDC) portals under their terms of use. Do not commit or redistribute survey microdata.
 
 The analysis is exploratory and was performed after prior inspection of the survey samples. Re-running these scripts is computational reproduction, not a new blinded validation. The KNHANES 2019 component design and singleton-PSU variance treatment remain unresolved and are presented as sensitivity analyses only.
 
@@ -48,11 +48,11 @@ The runner checks that inputs are present, runs the model, paired resampling, co
 
 Key entry points are `work/incremental_self_report_models.py` (primary incremental models), `work/review_paired_rao_wu.py` (500 paired PSU resamples), `work/reproduce_operating_point_table.py` (US operating-point table), and `work/korean_design_and_999_sensitivity.py` (Korea 2019 singleton and 2010 code sensitivity). The model development and fixed-model evaluation remain exploratory; point estimates use survey weights while model fitting is unweighted.
 
-All generated files in `outputs/` are aggregate summaries, model metadata or figures. Check the versioned `manifest.json` for file sizes and SHA-256 hashes. The release does not redistribute source survey files.
+All generated files in `outputs/` are aggregate summaries, model metadata or figures. The versioned `manifest.json` records file sizes and SHA-256 hashes for the `v0.1.2` tag; this later README update changes the README hash on the main branch without changing the tagged release. The release does not redistribute source survey files.
 
 ## Software version and archive
 
-This GitHub source update is version 0.1.2 (`v0.1.2`). The persistent Zenodo concept DOI is [10.5281/zenodo.24149658](https://doi.org/10.5281/zenodo.24149658); it may resolve to an earlier archived snapshot until the updated source package is deposited there. Check the DOI record’s version before treating the Zenodo archive as identical to the current GitHub tag.
+The analysis release is version 0.1.2, available as GitHub tag [`v0.1.2`](https://github.com/howordwang0/hearing_model_code_release/tree/v0.1.2) and as the publicly accessible Zenodo record [10.5281/zenodo.24487313](https://doi.org/10.5281/zenodo.24487313). As of 29 November 2026, the persistent [concept DOI](https://doi.org/10.5281/zenodo.24149658) resolves to version 0.1.2. The tagged and archived release remains unchanged; the README on the main branch has since been updated.
 
 ## License
 
