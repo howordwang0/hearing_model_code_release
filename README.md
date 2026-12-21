@@ -71,7 +71,7 @@ All generated files in `outputs/` are aggregate summaries, model metadata or fig
 
 ## Software version and archive
 
-The analysis release is version 0.2.0, available as GitHub tag [`v0.2.0`](https://github.com/howordwang0/hearing_model_code_release/tree/v0.2.0). The persistent Zenodo concept DOI is [10.5281/zenodo.24149658](https://doi.org/10.5281/zenodo.24149658); the version-specific DOI is recorded in `CITATION.cff` and on the Zenodo record.
+The analysis release is version 0.2.0, available as GitHub tag [`v0.2.0`](https://github.com/howordwang0/hearing_model_code_release/tree/v0.2.0). The persistent Zenodo concept DOI is [10.5281/zenodo.24149658](https://doi.org/10.5281/zenodo.24149658); the version-specific DOI for release 0.2.0 is [10.5281/zenodo.25488214](https://doi.org/10.5281/zenodo.25488214) (also recorded in `CITATION.cff`).
 
 ## License
 

@@ -13,5 +13,9 @@ authors:
 repository-code: "https://github.com/howordwang0/hearing_model_code_release"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.25488214"
+    description: "Version 0.2.0 DOI"
+  - type: doi
     value: "10.5281/zenodo.24149658"
+    description: "Concept DOI (all versions)"
 license: "CC-BY-4.0"

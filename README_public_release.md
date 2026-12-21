@@ -10,7 +10,7 @@ Version 0.2.0 adds the post hoc US-only secondary analysis reported in Table 1: 
 
 ## Current source and archive
 
-GitHub source tag: `v0.2.0`. Persistent Zenodo concept DOI: https://doi.org/10.5281/zenodo.24149658. The version-specific DOI for this release is recorded in `CITATION.cff` and on the Zenodo record.
+GitHub source tag: `v0.2.0`. Persistent Zenodo concept DOI: https://doi.org/10.5281/zenodo.24149658. Version-specific DOI for release 0.2.0: https://doi.org/10.5281/zenodo.25488214.
 
 ## License
 

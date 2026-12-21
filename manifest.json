@@ -8,8 +8,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 521,
-      "sha256": "5672e904c41fefeba587cb0d313779ac9da43e0f9fae54ed3a5a63f314b6791f"
+      "bytes": 655,
+      "sha256": "552b1303f66cb71ddce00c2e9d024f724545d754c270ce09e14a65013d53e4e0"
     },
     {
       "path": "LICENSE",
@@ -18,13 +18,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 6205,
-      "sha256": "6e60ec9fe1df9233172dbc1e015d0f430213a95912d1057b3542db38dba72e9b"
+      "bytes": 6272,
+      "sha256": "3ea51d68ec921c7c31bc264cb48ef12c00c06d541f0a05caea8d43f966b8e85f"
     },
     {
       "path": "README_public_release.md",
-      "bytes": 1723,
-      "sha256": "f04e7a58b51cc4e1279ecd1e596d663641e506eba05a854e882c3e4b057249d9"
+      "bytes": 1706,
+      "sha256": "6ba24e06ad3e8dd2f6165159f20de298b36d4469bee50ebe228d50fc04310c77"
     },
     {
       "path": "outputs/cross_country_hearing_exploratory_report.json",
