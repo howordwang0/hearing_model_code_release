@@ -60,6 +60,27 @@ for method, expected_ci in (("adjust", (0.0012, 0.0092)), ("average", (0.0007, 0
     got = (round(float(row.delta_low_t), 4), round(float(row.delta_high_t), 4))
     ok(got == expected_ci, f"Korea 2019 singleton sensitivity: {method}")
 
+# Post hoc secondary analysis: US adults reporting no hearing difficulty (Table 1).
+occ = pd.read_csv(OUT / "occult_burden_psu_bootstrap_ci.csv")
+expected_occ = {
+    "2001_2002": (6.9, 34.3),
+    "2003_2004": (4.3, 24.0),
+    "2011_2012": (4.2, 25.3),
+    "2015_2016": (4.5, 27.6),
+}
+for cycle, wanted in expected_occ.items():
+    row = occ[occ.cycle.eq(cycle)].iloc[0]
+    got = (round(100 * float(row.neg_prevalence), 1), round(100 * float(row.share_cases_neg), 1))
+    ok(got == wanted, f"Table 1 occult burden: {cycle}")
+
+ci = pd.read_csv(OUT / "self_report_negative_2015_2016_psu_bootstrap_ci.csv").set_index("metric")
+row = ci.loc["delta_auc"]
+ok((round(float(row.point), 4), round(float(row.ci_low), 4), round(float(row.ci_high), 4)) == (0.0061, -0.0035, 0.0160), "secondary analysis delta AUC interval (2015-2016)")
+
+perf = pd.read_csv(OUT / "self_report_negative_model_performance.csv")
+row = perf[perf.evaluation_cycle.eq("2015_2016")].iloc[0]
+ok(int(row.n) == 1981 and int(row.events) == 126 and round(float(row.base_age_sex_auc), 3) == 0.743 and round(float(row.expanded_routine_auc), 3) == 0.749, "secondary analysis AUC 0.743 to 0.749 (2015-2016)")
+
 print("PASS: " + str(len(checks)) + " manuscript aggregate checks")
 for check in checks:
     print("- " + check)

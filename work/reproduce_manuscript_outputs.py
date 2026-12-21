@@ -40,6 +40,9 @@ SCRIPTS = [
     "incremental_exploratory_dca.py",
     "reproduce_operating_point_table.py",
     "korean_design_and_999_sensitivity.py",
+    "run_us_incremental_and_occult.py",
+    "run_subgroup_and_reverse.py",
+    "run_psu_bootstrap.py",
     "verify_reproduction_outputs.py",
 ]
 
