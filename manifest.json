@@ -1,5 +1,5 @@
 {
-  "release_version": "0.1.2",
+  "release_version": "0.2.0",
   "contents": [
     {
       "path": ".gitignore",
@@ -8,23 +8,23 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 516,
-      "sha256": "97706c89f2a437f3143a938092dd2cc6ae56efda554ee2e6d2722e7b80f1fb05"
+      "bytes": 521,
+      "sha256": "5672e904c41fefeba587cb0d313779ac9da43e0f9fae54ed3a5a63f314b6791f"
     },
     {
       "path": "LICENSE",
-      "bytes": 17550,
-      "sha256": "dd98b14dcc0f6b97e9243485959f997bfdc1e6a7ec541d2a3f144c47cd384e2e"
+      "bytes": 17164,
+      "sha256": "32e7b8bcfecbd0358a90ae6588e46dfca550a3398446581e0213aec91c98c2d3"
     },
     {
       "path": "README.md",
-      "bytes": 4645,
-      "sha256": "001f069d56a3496cf0f98ed61c7cf05386bbb0a23b7271d1cb42530c1760447b"
+      "bytes": 6205,
+      "sha256": "6e60ec9fe1df9233172dbc1e015d0f430213a95912d1057b3542db38dba72e9b"
     },
     {
       "path": "README_public_release.md",
-      "bytes": 1583,
-      "sha256": "22827517115f50de0eb8e31e0d9bcabfed336d0961cb299acf5ab905179b356d"
+      "bytes": 1723,
+      "sha256": "f04e7a58b51cc4e1279ecd1e596d663641e506eba05a854e882c3e4b057249d9"
     },
     {
       "path": "outputs/cross_country_hearing_exploratory_report.json",
@@ -42,7 +42,7 @@
       "sha256": "39d06e5b14a4351015db31b7dc4223a7e2c21188a418229bd18a41ce5a615719"
     },
     {
-      "path": "outputs/korea_2019_RчЛмчлЛшобчоЧ_цОвч┤вцАз.csv",
+      "path": "outputs/korea_2019_R独立计算_探索性.csv",
       "bytes": 9887,
       "sha256": "1a3f853e48bbfa4698e6931761d6a947c0eec9c843e6b93c876a21d57c0133e1"
     },
@@ -52,12 +52,62 @@
       "sha256": "229813a7a2d05ad36f1f8fa4191f6e16be7c37aa1351ef99b08ee230b64936ac"
     },
     {
-      "path": "outputs/хвЮщЗПцибхЮЛ_ч│╗цХ░ф╕ОцПТшбешзДхИЩ_чаФчй╢чФи.json",
+      "path": "outputs/occult_burden_psu_bootstrap_ci.csv",
+      "bytes": 644,
+      "sha256": "96774200c23b66868167ee0b68167b5d8cc60ad5efb3b5837122dd41a883fd3d"
+    },
+    {
+      "path": "outputs/self_report_negative_2015_2016_psu_bootstrap_ci.csv",
+      "bytes": 1468,
+      "sha256": "6fce2bb1adde2b158460263a4283cd53b1a6026bf20e5dd0cfcd8d8037571800"
+    },
+    {
+      "path": "outputs/self_report_negative_decision_curves.csv",
+      "bytes": 3077,
+      "sha256": "904ad2ce1ddfd37f7dfed44a8ed2e710d859bb242aa7ddabab5fe0938b2e39d1"
+    },
+    {
+      "path": "outputs/self_report_negative_model_performance.csv",
+      "bytes": 671,
+      "sha256": "1191b0d29c8f3e250aa3b31a46278295190779a19a857d58861d2b6d56768131"
+    },
+    {
+      "path": "outputs/self_report_negative_operating_points.csv",
+      "bytes": 3764,
+      "sha256": "691aa270ab6716ef242562208341c6b3b7ae7b3d7f33f949d0087ae6f03cda47"
+    },
+    {
+      "path": "outputs/us_added_value_summary.json",
+      "bytes": 25471,
+      "sha256": "9de727463345c191ecf9311777f8575840ce043dd0445c435f6cd2a149ebc702"
+    },
+    {
+      "path": "outputs/us_cohort_counts_and_occult_burden.csv",
+      "bytes": 556,
+      "sha256": "ef8ee7413817ccbe69567c876a4c8eb5e61d68a01bd8d9cfe53fbeb96ac1a259"
+    },
+    {
+      "path": "outputs/us_incremental_fullcohort_trained_2011_2012.csv",
+      "bytes": 560,
+      "sha256": "fa6b159d125bf6c59f4c7cef26f3a7c18ae490d6be8d149b85fc2787eb4f24fb"
+    },
+    {
+      "path": "outputs/us_incremental_subgroups.csv",
+      "bytes": 2719,
+      "sha256": "c38bd33c3e0290baa13b688c073e1d4372de84dfa450d6e37f5ecec02f2149ba"
+    },
+    {
+      "path": "outputs/us_reverse_self_report_increment.csv",
+      "bytes": 493,
+      "sha256": "bfd3f2d3b6febf198c6c0d29f3d4d6b9ced3daae4238080e6d311eae10fcfb0d"
+    },
+    {
+      "path": "outputs/增量模型_系数与插补规则_研究用.json",
       "bytes": 4037,
       "sha256": "a6da254429171e0a770a147b360d419023be5b18c49f0d6c31deb76598ed5e63"
     },
     {
-      "path": "outputs/хдНца╕хРО_щЕНхп╣цК╜ца╖_цОвч┤вцАзч╗УцЮЬ.csv",
+      "path": "outputs/复核后_配对抽样_探索性结果.csv",
       "bytes": 22925,
       "sha256": "a8c78dbd6a9bba11842c6d2953aa0576d0f562dde2c804827ecd9e2db1b82330"
     },
@@ -73,98 +123,103 @@
     },
     {
       "path": "work/age_support_sensitivity.py",
-      "bytes": 3966,
-      "sha256": "d6dab4770f2b55c112ef8bc2999182e1d959637e95948fc5ee082a15798381c4"
+      "bytes": 3893,
+      "sha256": "a14256efdd51d3bdeb989addb0ca269b0539827f8684b0d0c0164e5b55b9072c"
     },
     {
       "path": "work/cross_country_calibration_and_matching.py",
-      "bytes": 6871,
-      "sha256": "d1721b68796746b346e00348806c3287a8b829d5c05579c55a82fdf0372baa6c"
+      "bytes": 6730,
+      "sha256": "a089ae9603f8a7b9498821fa3b00a6e3159c8c162f9fddca62a3ae80dd8b3728"
     },
     {
       "path": "work/cross_country_cohort_baseline.py",
-      "bytes": 4456,
-      "sha256": "5d6f35ced1c5cb9277934d2733b5a14e88ae471876182bb5c89b1702f7c5fec3"
+      "bytes": 4378,
+      "sha256": "85472ac61e5be59366e71edd39a33f3eacfaa431d3440d4496c37cbd9a329f35"
     },
     {
       "path": "work/cross_country_hearing_pilot.py",
-      "bytes": 11440,
-      "sha256": "1789414b6a3dbac5dbfa446c77eeb3c1a33062bc074c79d69edf259e79317404"
+      "bytes": 11262,
+      "sha256": "cc1721880215e2ae11f5f0ba20f7b22da3239775c71f0ea6b333402981796ce4"
     },
     {
       "path": "work/export_incremental_model_card.py",
-      "bytes": 3073,
-      "sha256": "9c22d60646ae8ea0e3127a134f9145bdbde40b8ba8b2e7b148280fcb3adbe43e"
+      "bytes": 3016,
+      "sha256": "e83fecc27bae8707cf1f8b00c461f806d7336eab92a447bcdcac49cee0d323a9"
     },
     {
       "path": "work/hearing_outcome_threshold_sensitivity.py",
-      "bytes": 3867,
-      "sha256": "28e23e8c1aad7da351de3e33263d321a045b20acacebfe9dc4366ac40f99fff2"
+      "bytes": 3807,
+      "sha256": "b4664422d0867e85c34bf372cdbca901bb141fd31e1c2ba013be21047e4fad49"
     },
     {
       "path": "work/incremental_complete_case_sensitivity.py",
-      "bytes": 3910,
-      "sha256": "8f0319baa42e93b58fead881d49d0aa9e5b54a9c42c1e714bca88633d10cb129"
+      "bytes": 3839,
+      "sha256": "77d36a54e1069921eb7b02075fecbda616b25229fcb4d3f054279831bec1a3f4"
     },
     {
       "path": "work/incremental_exploratory_dca.py",
-      "bytes": 4789,
-      "sha256": "bf4ee8c9f077568a131438f26aa5aa6cf25edafdc36805915a2d07f2c305e10c"
+      "bytes": 4696,
+      "sha256": "36bee1deb88e6e818dc47d971a037663e76c56ebc84620a692ee2d6aa452c8bd"
     },
     {
       "path": "work/incremental_same_cycle_recalibration.py",
-      "bytes": 6133,
-      "sha256": "257d47129d0da8d9112535d053a30eb28cb5375660f1afca0aed0e569a53d9a8"
+      "bytes": 6040,
+      "sha256": "a19d14e7c22d88f7fea45d628e50a72b80f94a26b722c59fe1223856f4ffdfa4"
     },
     {
       "path": "work/incremental_self_report_models.py",
-      "bytes": 4795,
-      "sha256": "8d2f9e1938f2e297fa9f624efe47706bfaa58727915d5abc9f7299b7ccd0ce6f"
+      "bytes": 4701,
+      "sha256": "72212160d101e14fbba80575688d65900b1eafa1f755fbb33e14715324730108"
     },
     {
       "path": "work/korea2019_independent_survey.R",
-      "bytes": 3801,
-      "sha256": "facc99d157428ef6ab772261ec6c94f4196658d995f5e93e7d8e5862767a76fc"
+      "bytes": 3733,
+      "sha256": "b607bea761c7caf3b6e70b0b514322c51d7bab9199d6608717866b9e0043eb28"
     },
     {
       "path": "work/korea2019_independent_survey.py",
-      "bytes": 4529,
-      "sha256": "eeb5470b4ecbe3195e9b30ff04cb3f2f961ea87be6ccd1feb56d8054b19a6639"
+      "bytes": 4447,
+      "sha256": "f25c3a68cdf17cbebb06407a29c46c42822a6824e4c968b44acbdedab3a7af5f"
     },
     {
       "path": "work/korea2019_lonely_sensitivity.R",
-      "bytes": 1112,
-      "sha256": "d63835782b5df6a4e17805ba4fc079c43806b82d0e89ab11ab44c6d4f3153073"
+      "bytes": 1087,
+      "sha256": "ea1d8e4bde3826c502bf986bb7383a3352dc6fc9e0713b82b9ca6427d82886aa"
     },
     {
       "path": "work/korean_design_and_999_sensitivity.py",
-      "bytes": 7585,
-      "sha256": "a45319ccf8e160fcd03d440cd320f1ba88f4445f817d905de4394208e0a3e31f"
+      "bytes": 7444,
+      "sha256": "f2485e9baee809167d424fb0c808cff778fccf70e8ee3a8a602406c94a0bfe32"
+    },
+    {
+      "path": "work/load_nhanes.py",
+      "bytes": 4664,
+      "sha256": "5885321dc3cd270ee8a9d5a4ccf5122ee5fb4134e9d4146a116f292d26df5c87"
     },
     {
       "path": "work/nhanes_corrected_pilot.py",
-      "bytes": 9769,
-      "sha256": "18fd01f8a9c6eb7f8bab3034c3cb27ff2b451a3524159a08325dbf31ee756870"
+      "bytes": 9612,
+      "sha256": "e4145ee50762e509dc8169d476ca7376ab20fc93f3325a28c4d2067bb0ed1ebb"
     },
     {
       "path": "work/prepare_revised_incremental_outputs.py",
-      "bytes": 5175,
-      "sha256": "fe92bd1cbe65961fa9e52ce866f25b8b5af288f075f2e35d5bb4fd2d4f08c84a"
+      "bytes": 5109,
+      "sha256": "1d0246ad34249c7822200cadc75cd10a153f934c1ebed8c7cded196ccec4c9cc"
     },
     {
       "path": "work/rebuild_primary_review_outputs.py",
-      "bytes": 6946,
-      "sha256": "cd9439f8ae2013673aff2fb18936e2111cb5096c17b7bc30e0ea894fa3019260"
+      "bytes": 6827,
+      "sha256": "aaa878b00b1e347b6c2241ec2da054cb643e727a43fe58faffddb3039533fd37"
     },
     {
       "path": "work/render_primary_review_materials.py",
-      "bytes": 6647,
-      "sha256": "30ea1e19b112a06c3baddfeb262c2e74b03a2ce507c5ec1a5be7e1399947e03c"
+      "bytes": 6552,
+      "sha256": "212de8ef80ee3557f44b653676a023610ef3673008143edb476431d2e4c462b8"
     },
     {
       "path": "work/reproduce_manuscript_outputs.py",
-      "bytes": 2562,
-      "sha256": "78527c78995745e44d2b5c208b996a6a9f7312b100c53bf6b5d5d39b3c62f142"
+      "bytes": 2665,
+      "sha256": "a07c894e3b151c832f2da23accd013270190b999c638c6b7a44d0c8af6367ab2"
     },
     {
       "path": "work/reproduce_operating_point_table.py",
@@ -173,53 +228,68 @@
     },
     {
       "path": "work/review_intercept_recalibration.py",
-      "bytes": 2683,
-      "sha256": "ae97a79f51db139ee059a4cf054f22690c9f113eb535ef59b9ddb06e9ba8a7e7"
+      "bytes": 2634,
+      "sha256": "13e494c91dc05011a57806f626b80111f364b3e6835191afd5b438b3f3be84aa"
     },
     {
       "path": "work/review_paired_rao_wu.py",
-      "bytes": 7751,
-      "sha256": "719c92c03dc5bbc806eec0017e25bf9e67f74bb1031ab5053f7a9216d5a8e9a6"
+      "bytes": 7627,
+      "sha256": "70e5745fe29efbd53776203f15d09626335bf40a7ed99857f001744120a412f5"
+    },
+    {
+      "path": "work/run_psu_bootstrap.py",
+      "bytes": 4062,
+      "sha256": "07147e6aed07ad4173101bee6be7945504baa343f0d01dbba92ece4f23f791c8"
+    },
+    {
+      "path": "work/run_subgroup_and_reverse.py",
+      "bytes": 2775,
+      "sha256": "3cbb8b460b73ffcf6f7423831f304bd8be017d58906a5101e7882914da862991"
+    },
+    {
+      "path": "work/run_us_incremental_and_occult.py",
+      "bytes": 8724,
+      "sha256": "b82257a11485491a5ada8c08a18c9de6843d60c4668359f2a16d63c0ed4a5b42"
     },
     {
       "path": "work/survey_paired_auc.py",
-      "bytes": 3252,
-      "sha256": "72f61bc9e6b4da975b7d7b1f55cf2ebf79059abb28b45e8dcc38a3eada4a15dd"
+      "bytes": 3187,
+      "sha256": "1c2cd8e71d95b4a013b4d7090f6abd8f7a0ffb2b9812752baf19a6e8610cda95"
     },
     {
       "path": "work/test_incremental_apparent_recalibration.py",
-      "bytes": 1588,
-      "sha256": "4a8e34d07634b6d21fa147b0114986a64062ff35deddec9cfa25059dcfeba03f"
+      "bytes": 1562,
+      "sha256": "8202bdc2efe59afd03ed8c586a04d96134d6d40286ee51ba3e7680ea8039524f"
     },
     {
       "path": "work/test_korea2019_independent_survey.py",
-      "bytes": 1893,
-      "sha256": "81a566f0e833f1d7ebc6cd4a42988c7d75a66e0f2f9b17119ea6df2d7509842e"
+      "bytes": 1863,
+      "sha256": "81b52b243945796238b439abaf4cff21c7b419446d17e0ecb5ac0b0c8f954aba"
     },
     {
       "path": "work/test_korean_sensitivity_outputs.py",
-      "bytes": 2223,
-      "sha256": "eb4071ba90cf306163794515e12736800d585ffb7eeddd74183f507190106af5"
+      "bytes": 2186,
+      "sha256": "91664dc7c62c75ac0f1c5c2ea2e9b601752df94cc84e2bf8f72261e1f67cca78"
     },
     {
       "path": "work/test_survey_paired_auc.py",
-      "bytes": 1040,
-      "sha256": "584bb0fd87e127b440c6cf751dc3626bd567d7341f26a057a132f618f723d066"
+      "bytes": 1016,
+      "sha256": "4494df84883acd7daafdc76056a1145f4f28b7b9c58036fb2571b556a20c6473"
     },
     {
       "path": "work/validate_nhanes_2003_2004.py",
-      "bytes": 6913,
-      "sha256": "9c3423aed5d8b61efebf699e5ed84d4df4b47c7217eff2532899c601f39f0167"
+      "bytes": 6786,
+      "sha256": "5641b1a2dfe01d14ce96a938917e84faeff02046c03fb8fc2740dd7443e27808"
     },
     {
       "path": "work/verify_reproduction_outputs.py",
-      "bytes": 3168,
-      "sha256": "41197253ff85b32a5d8660254e340fc00b46ebc8258be26306b2231554c2493c"
+      "bytes": 4333,
+      "sha256": "6619accc240f0cad5fe4d0690ec00d15b93c9522481230d0af3f69c81bcc61ac"
     },
     {
       "path": "work/verify_survey_auc.R",
-      "bytes": 792,
-      "sha256": "0f03846a0c799730d5cd872df4260bceea41edc9f8473b2e968062a6a8f8e171"
+      "bytes": 777,
+      "sha256": "21d89a58f4cead1a38534083560e9e0187ee5fd33f21df5b5e6d66f0796c80a6"
     }
   ],
   "includes_individual_data": false

@@ -1,14 +1,16 @@
-# Incremental hearing-loss model analysis code
+# Hearing-loss model analysis code
 
-This source-only release accompanies the exploratory manuscript “Incremental Value of Routine Examination Variables Beyond Self-reported Hearing for Audiometric Hearing Loss.” It contains analysis scripts, aggregate outputs, and model metadata; it does not contain individual-level KNHANES or NHANES records.
+This source-only release accompanies the manuscript “Routine Clinical Variables Add Little to Self-Reported Hearing for Identifying Audiometric Hearing Loss: A Cross-Survey Prediction Study.” It contains analysis scripts, aggregate outputs, and model metadata; it does not contain individual-level KNHANES or NHANES records.
 
-Obtain survey files from the official Korea Disease Control and Prevention Agency and US Centers for Disease Control and Prevention portals under their data-use terms. Never commit or redistribute survey microdata. See `README.md` for the exact input layout, pinned Python environment, R requirements, and one-command reproduction workflow.
+Obtain survey files from the official Korea Disease Control and Prevention Agency and US Centers for Disease Control and Prevention portals under their data-use terms. Never commit or redistribute survey microdata. See `README.md` for the exact input layout, pinned Python environment, R requirements, and reproduction commands.
 
-The full workflow includes the operating-point Table 4 generator and an aggregate-result verifier. It was rerun from a clean Python 3.12.14 environment in November 2026. Korean 2019 singleton-PSU intervals remain design-sensitive, and the analysis is exploratory rather than a clinical decision tool or a new blinded validation.
+## Version 0.2.0
+
+Version 0.2.0 adds the post hoc US-only secondary analysis reported in Table 1: audiometric hearing loss among NHANES 2001–2016 participants aged 40–69 years who reported no hearing difficulty. The new scripts are `work/load_nhanes.py`, `work/run_us_incremental_and_occult.py`, `work/run_subgroup_and_reverse.py`, and `work/run_psu_bootstrap.py`. The analysis is exploratory, was not part of the original hypothesis, and does not establish a clinical decision tool. The primary model results are unchanged from version 0.1.2.
 
 ## Current source and archive
 
-GitHub source tag: `v0.1.2`. Persistent Zenodo concept DOI: https://doi.org/10.5281/zenodo.24149658. The Zenodo concept record may still resolve to archived version 0.1.1 until this updated source snapshot is deposited; verify the version shown on the DOI landing page.
+GitHub source tag: `v0.2.0`. Persistent Zenodo concept DOI: https://doi.org/10.5281/zenodo.24149658. The version-specific DOI for this release is recorded in `CITATION.cff` and on the Zenodo record.
 
 ## License
 

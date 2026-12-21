@@ -1,8 +1,19 @@
 # Hearing-loss model analysis code
 
-This repository contains the analysis code and aggregate outputs accompanying the manuscript “Self-Reported Hearing and Routine Examination Variables for Audiometric Hearing Loss: Incremental Discrimination and Referral Comparisons in Korean and US Surveys.” No individual-level KNHANES or NHANES records are included. Obtain source files from the official Korea Disease Control and Prevention Agency (KDCA) and US Centers for Disease Control and Prevention (CDC) portals under their terms of use. Do not commit or redistribute survey microdata.
+This repository contains the analysis code and aggregate outputs accompanying the manuscript “Routine Clinical Variables Add Little to Self-Reported Hearing for Identifying Audiometric Hearing Loss: A Cross-Survey Prediction Study.” No individual-level KNHANES or NHANES records are included. Obtain source files from the official Korea Disease Control and Prevention Agency (KDCA) and US Centers for Disease Control and Prevention (CDC) portals under their terms of use. Do not commit or redistribute survey microdata.
 
 The analysis is exploratory and was performed after prior inspection of the survey samples. Re-running these scripts is computational reproduction, not a new blinded validation. The KNHANES 2019 component design and singleton-PSU variance treatment remain unresolved and are presented as sensitivity analyses only.
+
+## What changed in version 0.2.0
+
+Version 0.2.0 adds the post hoc secondary analysis reported in Table 1: audiometric hearing loss among US NHANES 2001–2016 participants aged 40–69 years who reported no hearing difficulty. The added scripts are:
+
+- `work/load_nhanes.py`: reads and harmonizes the four NHANES cycles (2001–2002, 2003–2004, 2011–2012, 2015–2016).
+- `work/run_us_incremental_and_occult.py`: estimates weighted occult burden and compares age plus sex with age, sex, and routine variables among people who reported no hearing difficulty.
+- `work/run_subgroup_and_reverse.py`: generates supporting subgroup and reverse-increment tables (exploratory; not used for the manuscript’s reported estimates).
+- `work/run_psu_bootstrap.py`: computes 500-replicate PSU bootstrap intervals for the Table 1 burden estimates and the 2015–2016 AUC difference.
+
+These scripts use four-fold PSU-grouped cross-validation for penalty selection, consistent with the primary models. They write aggregate CSV/JSON files to `outputs/` and do not modify the primary-model outputs. The secondary analysis is US-only, post hoc, and exploratory; it was not part of the original hypothesis.
 
 ## Reproduce the analysis
 
@@ -44,15 +55,23 @@ From the repository root, run the complete sequence and aggregate-output checks:
 python work/reproduce_manuscript_outputs.py
 ```
 
-The runner checks that inputs are present, runs the model, paired resampling, cohort summaries, calibration, decision-curve and sensitivity scripts in dependency order, creates the Table 4 operating-point summary, and finishes with `work/verify_reproduction_outputs.py`. Intermediate R survey files are written to temporary directories under `work/data` and removed on normal completion. If a run is interrupted, inspect and remove only temporary files created by that interrupted run before restarting.
+The runner checks that inputs are present, runs the model, paired resampling, cohort summaries, calibration, decision-curve, sensitivity, and US occult-hearing secondary scripts in dependency order, creates the Table 4 operating-point summary, and finishes with `work/verify_reproduction_outputs.py`. Intermediate R survey files are written to temporary directories under `work/data` and removed on normal completion. If a run is interrupted, inspect and remove only temporary files created by that interrupted run before restarting.
 
-Key entry points are `work/incremental_self_report_models.py` (primary incremental models), `work/review_paired_rao_wu.py` (500 paired PSU resamples), `work/reproduce_operating_point_table.py` (US operating-point table), and `work/korean_design_and_999_sensitivity.py` (Korea 2019 singleton and 2010 code sensitivity). The model development and fixed-model evaluation remain exploratory; point estimates use survey weights while model fitting is unweighted.
+For the US secondary analysis only (requires NHANES 2001–2016 files, no KNHANES or R):
 
-All generated files in `outputs/` are aggregate summaries, model metadata or figures. The versioned `manifest.json` records file sizes and SHA-256 hashes for the `v0.1.2` tag; this later README update changes the README hash on the main branch without changing the tagged release. The release does not redistribute source survey files.
+```powershell
+python work/run_us_incremental_and_occult.py
+python work/run_subgroup_and_reverse.py
+python work/run_psu_bootstrap.py
+```
+
+Key entry points are `work/incremental_self_report_models.py` (primary incremental models), `work/review_paired_rao_wu.py` (500 paired PSU resamples), `work/reproduce_operating_point_table.py` (US operating-point table), `work/run_us_incremental_and_occult.py` and `work/run_psu_bootstrap.py` (US occult-hearing secondary analysis), and `work/korean_design_and_999_sensitivity.py` (Korea 2019 singleton and 2010 code sensitivity). The model development and fixed-model evaluation remain exploratory; point estimates use survey weights while model fitting is unweighted.
+
+All generated files in `outputs/` are aggregate summaries, model metadata or figures. The versioned `manifest.json` records file sizes and SHA-256 hashes for the `v0.2.0` tag. The release does not redistribute source survey files.
 
 ## Software version and archive
 
-The analysis release is version 0.1.2, available as GitHub tag [`v0.1.2`](https://github.com/howordwang0/hearing_model_code_release/tree/v0.1.2) and as the publicly accessible Zenodo record [10.5281/zenodo.24487313](https://doi.org/10.5281/zenodo.24487313). As of 29 November 2026, the persistent [concept DOI](https://doi.org/10.5281/zenodo.24149658) resolves to version 0.1.2. The tagged and archived release remains unchanged; the README on the main branch has since been updated.
+The analysis release is version 0.2.0, available as GitHub tag [`v0.2.0`](https://github.com/howordwang0/hearing_model_code_release/tree/v0.2.0). The persistent Zenodo concept DOI is [10.5281/zenodo.24149658](https://doi.org/10.5281/zenodo.24149658); the version-specific DOI is recorded in `CITATION.cff` and on the Zenodo record.
 
 ## License
 
