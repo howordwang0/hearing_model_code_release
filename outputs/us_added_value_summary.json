@@ -1,0 +1,816 @@
+{
+  "note": "US-only exploratory analysis; models trained in NHANES 2011-2012, evaluated in later/earlier NHANES cycles. Weights used for point estimates only.",
+  "cohort_counts": [
+    {
+      "cycle": "2001_2002",
+      "n": 1040,
+      "events": 148,
+      "prevalence_weighted": 0.13903090410709856,
+      "self_report_negative_n": 746,
+      "self_report_negative_events": 52,
+      "self_report_negative_prevalence_weighted": 0.06885889166694585,
+      "share_of_cases_self_report_negative_weighted": 0.34269571591295056,
+      "self_report_positive_n": 294
+    },
+    {
+      "cycle": "2003_2004",
+      "n": 977,
+      "events": 142,
+      "prevalence_weighted": 0.12465241830368436,
+      "self_report_negative_n": 690,
+      "self_report_negative_events": 41,
+      "self_report_negative_prevalence_weighted": 0.04327047082229728,
+      "share_of_cases_self_report_negative_weighted": 0.23978135280030283,
+      "self_report_positive_n": 287
+    },
+    {
+      "cycle": "2011_2012",
+      "n": 2236,
+      "events": 258,
+      "prevalence_weighted": 0.12067845094973358,
+      "self_report_negative_n": 1696,
+      "self_report_negative_events": 89,
+      "self_report_negative_prevalence_weighted": 0.04162826539549009,
+      "share_of_cases_self_report_negative_weighted": 0.2526146695652096,
+      "self_report_positive_n": 540
+    },
+    {
+      "cycle": "2015_2016",
+      "n": 2564,
+      "events": 337,
+      "prevalence_weighted": 0.11959096802535726,
+      "self_report_negative_n": 1981,
+      "self_report_negative_events": 126,
+      "self_report_negative_prevalence_weighted": 0.04511312115542768,
+      "share_of_cases_self_report_negative_weighted": 0.27618227114975713,
+      "self_report_positive_n": 583
+    }
+  ],
+  "incremental_full": [
+    {
+      "training_cycle": "2011_2012",
+      "evaluation_cycle": "2015_2016",
+      "n": 2564,
+      "events": 337,
+      "base_auc": 0.8457323107643038,
+      "expanded_auc": 0.8469249268140147,
+      "delta_auc": 0.0011926160497108818,
+      "base_brier": 0.08261478130121354,
+      "expanded_brier": 0.08267427590481771,
+      "delta_brier": 5.94946036041738e-05
+    },
+    {
+      "training_cycle": "2011_2012",
+      "evaluation_cycle": "2003_2004",
+      "n": 977,
+      "events": 142,
+      "base_auc": 0.8222466554889111,
+      "expanded_auc": 0.8269965397937219,
+      "delta_auc": 0.004749884304810825,
+      "base_brier": 0.08861639578255731,
+      "expanded_brier": 0.08794234824273328,
+      "delta_brier": -0.0006740475398240298
+    },
+    {
+      "training_cycle": "2011_2012",
+      "evaluation_cycle": "2001_2002",
+      "n": 1040,
+      "events": 148,
+      "base_auc": 0.8233592928253108,
+      "expanded_auc": 0.8258041301032021,
+      "delta_auc": 0.002444837277891243,
+      "base_brier": 0.0962393526739001,
+      "expanded_brier": 0.09616533576545337,
+      "delta_brier": -7.40169084467307e-05
+    }
+  ],
+  "self_report_negative_performance": [
+    {
+      "training_cycle": "2011_2012",
+      "evaluation_cycle": "2015_2016",
+      "n": 1981,
+      "events": 126,
+      "prevalence_weighted": 0.04511312115542768,
+      "base_age_sex_auc": 0.7433455770819881,
+      "expanded_routine_auc": 0.7494187923281259,
+      "delta_auc": 0.0060732152461377975,
+      "base_age_sex_brier": 0.04192514755825322,
+      "expanded_routine_brier": 0.0415163307527634,
+      "delta_brier": -0.00040881680548982
+    },
+    {
+      "training_cycle": "2011_2012",
+      "evaluation_cycle": "2003_2004",
+      "n": 690,
+      "events": 41,
+      "prevalence_weighted": 0.04327047082229728,
+      "base_age_sex_auc": 0.7426745098593182,
+      "expanded_routine_auc": 0.7572461591882758,
+      "delta_auc": 0.014571649328957603,
+      "base_age_sex_brier": 0.03954622465740227,
+      "expanded_routine_brier": 0.03927268070001325,
+      "delta_brier": -0.0002735439573890164
+    },
+    {
+      "training_cycle": "2011_2012",
+      "evaluation_cycle": "2001_2002",
+      "n": 746,
+      "events": 52,
+      "prevalence_weighted": 0.06885889166694585,
+      "base_age_sex_auc": 0.766642638776767,
+      "expanded_routine_auc": 0.7739347554535689,
+      "delta_auc": 0.007292116676801963,
+      "base_age_sex_brier": 0.06092390276083781,
+      "expanded_routine_brier": 0.060602741083115995,
+      "delta_brier": -0.00032116167772181653
+    }
+  ],
+  "self_report_negative_operating_points": [
+    {
+      "evaluation_cycle": "2015_2016",
+      "referral_fraction_target": 0.1,
+      "strategy": "routine_model",
+      "referral_fraction_empirical": 0.10045431600201918,
+      "referral_fraction_weighted": 0.0739877166233538,
+      "threshold": 0.12331021509115367,
+      "sensitivity": 0.29301783894007855,
+      "specificity": 0.9363602446521418,
+      "detected_cases_per_1000": 13.218949268805357,
+      "missed_cases_per_1000": 31.894171886622317,
+      "referrals_per_detected_case": 5.5970951335711066,
+      "nnr": 5.5970951335711066
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "referral_fraction_target": 0.1,
+      "strategy": "age_sex_model",
+      "referral_fraction_empirical": 0.10802624936900555,
+      "referral_fraction_weighted": 0.09052396177013501,
+      "threshold": 0.126751716974526,
+      "sensitivity": 0.18674577776157514,
+      "specificity": 0.9140219865916958,
+      "detected_cases_per_1000": 8.42468489742251,
+      "missed_cases_per_1000": 36.68843625800516,
+      "referrals_per_detected_case": 10.745085765502086,
+      "nnr": 10.745085765502086
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "referral_fraction_target": 0.2,
+      "strategy": "routine_model",
+      "referral_fraction_empirical": 0.20040383644623927,
+      "referral_fraction_weighted": 0.16690284779356143,
+      "threshold": 0.09007421851343088,
+      "sensitivity": 0.4512448728699759,
+      "specificity": 0.8465307394836807,
+      "detected_cases_per_1000": 20.357064620548776,
+      "missed_cases_per_1000": 24.756056534878894,
+      "referrals_per_detected_case": 8.198767892355502,
+      "nnr": 8.198767892355502
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "referral_fraction_target": 0.2,
+      "strategy": "age_sex_model",
+      "referral_fraction_empirical": 0.20191822311963656,
+      "referral_fraction_weighted": 0.17956862093649306,
+      "threshold": 0.09392532925427959,
+      "sensitivity": 0.4095829356816558,
+      "specificity": 0.8312982826501779,
+      "detected_cases_per_1000": 18.47756460060228,
+      "missed_cases_per_1000": 26.635556554825396,
+      "referrals_per_detected_case": 9.718197436616729,
+      "nnr": 9.718197436616729
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "referral_fraction_target": 0.3,
+      "strategy": "routine_model",
+      "referral_fraction_empirical": 0.3003533568904594,
+      "referral_fraction_weighted": 0.2554646640213449,
+      "threshold": 0.06804341404619016,
+      "sensitivity": 0.5690064614830942,
+      "specificity": 0.7593484509240588,
+      "detected_cases_per_1000": 25.66965743510801,
+      "missed_cases_per_1000": 19.443463720319652,
+      "referrals_per_detected_case": 9.952009085713378,
+      "nnr": 9.952009085713378
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "referral_fraction_target": 0.3,
+      "strategy": "age_sex_model",
+      "referral_fraction_empirical": 0.309439676930843,
+      "referral_fraction_weighted": 0.26801475357890303,
+      "threshold": 0.06892932272729563,
+      "sensitivity": 0.6032858987451644,
+      "specificity": 0.7478249528061152,
+      "detected_cases_per_1000": 27.21610984145167,
+      "missed_cases_per_1000": 17.897011313975995,
+      "referrals_per_detected_case": 9.84765108387024,
+      "nnr": 9.84765108387024
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "referral_fraction_target": 0.1,
+      "strategy": "routine_model",
+      "referral_fraction_empirical": 0.1,
+      "referral_fraction_weighted": 0.0603827010959884,
+      "threshold": 0.12660063822034362,
+      "sensitivity": 0.2461478388941585,
+      "specificity": 0.9480189889634837,
+      "detected_cases_per_1000": 10.65093288084122,
+      "missed_cases_per_1000": 32.61953794145607,
+      "referrals_per_detected_case": 5.669240598126774,
+      "nnr": 5.669240598126774
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "referral_fraction_target": 0.1,
+      "strategy": "age_sex_model",
+      "referral_fraction_empirical": 0.10434782608695652,
+      "referral_fraction_weighted": 0.06368208012590076,
+      "threshold": 0.13099978580581598,
+      "sensitivity": 0.2574154598776278,
+      "specificity": 0.94507999348027,
+      "detected_cases_per_1000": 11.13848814584313,
+      "missed_cases_per_1000": 32.13198267645415,
+      "referrals_per_detected_case": 5.717300166061301,
+      "nnr": 5.717300166061301
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "referral_fraction_target": 0.2,
+      "strategy": "routine_model",
+      "referral_fraction_empirical": 0.2,
+      "referral_fraction_weighted": 0.11256751095983113,
+      "threshold": 0.09657362850154932,
+      "sensitivity": 0.44634321237500135,
+      "specificity": 0.9025283247061697,
+      "detected_cases_per_1000": 19.31348094780294,
+      "missed_cases_per_1000": 23.956989874494354,
+      "referrals_per_detected_case": 5.828442385091464,
+      "nnr": 5.828442385091464
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "referral_fraction_target": 0.2,
+      "strategy": "age_sex_model",
+      "referral_fraction_empirical": 0.21594202898550724,
+      "referral_fraction_weighted": 0.12908473368234397,
+      "threshold": 0.09392532925427959,
+      "sensitivity": 0.41586643835140036,
+      "specificity": 0.8838856816814596,
+      "detected_cases_per_1000": 17.994736586656956,
+      "missed_cases_per_1000": 25.27573423564032,
+      "referrals_per_detected_case": 7.1734717016118985,
+      "nnr": 7.1734717016118985
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "referral_fraction_target": 0.3,
+      "strategy": "routine_model",
+      "referral_fraction_empirical": 0.30144927536231886,
+      "referral_fraction_weighted": 0.18286809883275046,
+      "threshold": 0.07397414959882537,
+      "sensitivity": 0.5511544594607888,
+      "specificity": 0.8337885671692934,
+      "detected_cases_per_1000": 23.848712956677087,
+      "missed_cases_per_1000": 19.42175786562019,
+      "referrals_per_detected_case": 7.667839315477678,
+      "nnr": 7.667839315477678
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "referral_fraction_target": 0.3,
+      "strategy": "age_sex_model",
+      "referral_fraction_empirical": 0.3173913043478261,
+      "referral_fraction_weighted": 0.1912915876378146,
+      "threshold": 0.06892932272729563,
+      "sensitivity": 0.46430643180165415,
+      "specificity": 0.8210561872433465,
+      "detected_cases_per_1000": 20.090757909878437,
+      "missed_cases_per_1000": 23.17971291241884,
+      "referrals_per_detected_case": 9.521372389030596,
+      "nnr": 9.521372389030596
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "referral_fraction_target": 0.1,
+      "strategy": "routine_model",
+      "referral_fraction_empirical": 0.10053619302949061,
+      "referral_fraction_weighted": 0.06901113750043061,
+      "threshold": 0.11352866105929833,
+      "sensitivity": 0.3669608175687189,
+      "specificity": 0.9530225634697181,
+      "detected_cases_per_1000": 25.268515182978298,
+      "missed_cases_per_1000": 43.59037648396757,
+      "referrals_per_detected_case": 2.731111701684743,
+      "nnr": 2.731111701684743
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "referral_fraction_target": 0.1,
+      "strategy": "age_sex_model",
+      "referral_fraction_empirical": 0.10053619302949061,
+      "referral_fraction_weighted": 0.07035139753425565,
+      "threshold": 0.11874608578606388,
+      "sensitivity": 0.3488546092638756,
+      "specificity": 0.950244216077647,
+      "detected_cases_per_1000": 24.021741746815945,
+      "missed_cases_per_1000": 44.837149920129924,
+      "referrals_per_detected_case": 2.928655143983498,
+      "nnr": 2.928655143983498
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "referral_fraction_target": 0.2,
+      "strategy": "routine_model",
+      "referral_fraction_empirical": 0.20241286863270777,
+      "referral_fraction_weighted": 0.1419208040191525,
+      "threshold": 0.08216476985573372,
+      "sensitivity": 0.4675173623434884,
+      "specificity": 0.8821574134885279,
+      "detected_cases_per_1000": 32.19272740602654,
+      "missed_cases_per_1000": 36.666164260919324,
+      "referrals_per_detected_case": 4.408474070220737,
+      "nnr": 4.408474070220737
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "referral_fraction_target": 0.2,
+      "strategy": "age_sex_model",
+      "referral_fraction_empirical": 0.20107238605898123,
+      "referral_fraction_weighted": 0.13150533311299964,
+      "threshold": 0.08480115036639135,
+      "sensitivity": 0.43176614861846035,
+      "specificity": 0.8906992788214184,
+      "detected_cases_per_1000": 29.730938453173003,
+      "missed_cases_per_1000": 39.12795321377284,
+      "referrals_per_detected_case": 4.423181371153956,
+      "nnr": 4.423181371153956
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "referral_fraction_target": 0.3,
+      "strategy": "routine_model",
+      "referral_fraction_empirical": 0.30160857908847183,
+      "referral_fraction_weighted": 0.21929741878664485,
+      "threshold": 0.06222413691314384,
+      "sensitivity": 0.5378705199018551,
+      "specificity": 0.8042614064669911,
+      "detected_cases_per_1000": 37.037167860765685,
+      "missed_cases_per_1000": 31.821723806180163,
+      "referrals_per_detected_case": 5.921009392809206,
+      "nnr": 5.921009392809206
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "referral_fraction_target": 0.3,
+      "strategy": "age_sex_model",
+      "referral_fraction_empirical": 0.30160857908847183,
+      "referral_fraction_weighted": 0.2165259779837129,
+      "threshold": 0.062066995404917565,
+      "sensitivity": 0.5302865112879733,
+      "specificity": 0.8066769526771825,
+      "detected_cases_per_1000": 36.51494143322122,
+      "missed_cases_per_1000": 32.343950233724634,
+      "referrals_per_detected_case": 5.929791189168333,
+      "nnr": 5.929791189168333
+    }
+  ],
+  "decision_curves": [
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.05,
+      "strategy": "routine_model",
+      "net_benefit_weighted": 0.016985689185563178
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.05,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": 0.016113607275507428
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.05,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.0051440829942866724
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.05,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.1,
+      "strategy": "routine_model",
+      "net_benefit_weighted": 0.004135578987257798
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.1,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": 0.002723633893344007
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.1,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.06098542093841374
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.1,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.15,
+      "strategy": "routine_model",
+      "net_benefit_weighted": 0.0007578863805674698
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.15,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": -0.0017402904148553322
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.15,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.12339632805243807
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.15,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.2,
+      "strategy": "routine_model",
+      "net_benefit_weighted": -0.0012078890571876626
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.2,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": -0.0024302018091529798
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.2,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.1936085985557155
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.2,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.25,
+      "strategy": "routine_model",
+      "net_benefit_weighted": -0.00022384580394299727
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.25,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.25,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.27318250512609654
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.25,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.3,
+      "strategy": "routine_model",
+      "net_benefit_weighted": -0.00015021540300622606
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.3,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.3,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.36412411263510347
+    },
+    {
+      "evaluation_cycle": "2015_2016",
+      "threshold": 0.3,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.05,
+      "strategy": "routine_model",
+      "net_benefit_weighted": 0.011604609959007348
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.05,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": 0.015083228296180317
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.05,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.0070837149238975935
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.05,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.1,
+      "strategy": "routine_model",
+      "net_benefit_weighted": 0.008779105694909597
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.1,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": 0.004702900539242719
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.1,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.06303281019744744
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.1,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.15,
+      "strategy": "routine_model",
+      "net_benefit_weighted": 0.002148755809255699
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.15,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": 0.001950743031505138
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.15,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.12556415197376788
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.15,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.2,
+      "strategy": "routine_model",
+      "net_benefit_weighted": 0.0016555668538679748
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.2,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": 0.0021360949076507526
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.2,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.19591191147212839
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.2,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.25,
+      "strategy": "routine_model",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.25,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.25,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.27563937223693696
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.25,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.3,
+      "strategy": "routine_model",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.3,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.3,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.36675647025386093
+    },
+    {
+      "evaluation_cycle": "2003_2004",
+      "threshold": 0.3,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.05,
+      "strategy": "routine_model",
+      "net_benefit_weighted": 0.031085926219676808
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.05,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": 0.030602310707161347
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.05,
+      "strategy": "refer_all",
+      "net_benefit_weighted": 0.01985146491257458
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.05,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.1,
+      "strategy": "routine_model",
+      "net_benefit_weighted": 0.02043676779734448
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.1,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": 0.020931781596393872
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.1,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.03460123148117127
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.1,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.15,
+      "strategy": "routine_model",
+      "net_benefit_weighted": 0.005008290884566588
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.15,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": 0.004200224790198982
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.15,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.09546012745065192
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.15,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.2,
+      "strategy": "routine_model",
+      "net_benefit_weighted": 0.0011621528150588334
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.2,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": -0.00019917721619719316
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.2,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.16392638541631768
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.2,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.25,
+      "strategy": "routine_model",
+      "net_benefit_weighted": -0.00017290548952385418
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.25,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.25,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.2415214777774055
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.25,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.3,
+      "strategy": "routine_model",
+      "net_benefit_weighted": -0.00022230705795924112
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.3,
+      "strategy": "age_sex_model",
+      "net_benefit_weighted": 0.0
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.3,
+      "strategy": "refer_all",
+      "net_benefit_weighted": -0.3302015833329344
+    },
+    {
+      "evaluation_cycle": "2001_2002",
+      "threshold": 0.3,
+      "strategy": "refer_none",
+      "net_benefit_weighted": 0.0
+    }
+  ]
+}
